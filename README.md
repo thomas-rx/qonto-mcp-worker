@@ -38,8 +38,8 @@ A remote [Model Context Protocol](https://modelcontextprotocol.io) server for th
 ### 1. Clone and install
 
 ```bash
-git clone <this-repo>
-cd qonto-mcp
+git clone git@github.com:thomas-rx/qonto-mcp-worker.git
+cd qonto-mcp-worker
 npm install
 ```
 
