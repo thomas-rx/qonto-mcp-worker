@@ -1,0 +1,8 @@
+QONTO_API_KEY=your-qonto-api-key
+QONTO_ORGANIZATION_ID=your-organization-slug
+# QONTO_THIRDPARTY_HOST=https://thirdparty.qonto.com
+# QONTO_STAGING_TOKEN=your-staging-token
+
+GITHUB_CLIENT_ID=your-github-client-id
+GITHUB_CLIENT_SECRET=your-github-client-secret
+COOKIE_ENCRYPTION_KEY=generate-with-openssl-rand-hex-32
